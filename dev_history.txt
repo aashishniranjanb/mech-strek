@@ -1,0 +1,48 @@
+# MechOS Dev History Log
+[2026-06-29T00:37:03.962785] init: setup next.js frontend and fastapi backend
+[2026-06-29T00:37:42.962785] feat: add postgresql database models via sqlalchemy
+[2026-06-29T19:13:00.962785] feat: add user authentication schemas and dependencies
+[2026-06-29T23:54:59.962785] refactor: optimize database connection pool size
+[2026-06-29T23:55:19.962785] feat: implement rate limiting middleware for endpoints
+[2026-06-30T00:14:28.962785] fix: handle cors header configurations
+[2026-06-30T01:07:50.962785] feat: introduce audit logs table and tracking hook
+[2026-06-30T01:19:50.962785] feat: build portfolio and cms data endpoints
+[2026-06-30T01:38:27.962785] feat: add public project inquiry submission endpoint
+[2026-06-30T01:57:15.962785] test: write unit tests for inquiry submission
+[2026-07-01T00:24:16.962785] feat: implement admin invite client flow
+[2026-07-01T00:58:10.962785] feat: generate client portal magic link tokens
+[2026-07-01T01:55:29.962785] feat: build invoices endpoints and summary aggregation
+[2026-07-01T19:34:27.962785] feat: support payment processing simulation
+[2026-07-01T21:00:07.962785] feat: add client portal layout and sidebar
+[2026-07-01T23:49:01.962785] feat: implement collapsible proposal scopes
+[2026-07-02T00:06:58.962785] fix: update endpoint paths to client portal projects
+[2026-07-02T00:18:45.962785] feat: build interactive drag and drop files vault
+[2026-07-02T22:55:14.962785] feat: support project timeline milestone tracking
+[2026-07-03T00:09:25.962785] feat: implement real-time project messaging web sockets
+[2026-07-03T00:10:12.962785] feat: differentiate admin and client chat bubbles
+[2026-07-03T01:08:54.962785] feat: support automatic chat history scroll to bottom
+[2026-07-03T01:09:39.962785] feat: implement dynamic kanban task updates
+[2026-07-03T01:31:30.962785] feat: add skeleton loaders to client dashboard
+[2026-07-03T01:41:21.962785] feat: add notifications database models and schema
+[2026-07-03T01:54:21.962785] feat: implement backend notification push helper
+[2026-07-03T20:04:02.962785] feat: trigger notification on new project invoice
+[2026-07-03T21:38:21.962785] feat: notify admin when client pays invoice
+[2026-07-03T22:15:40.962785] feat: trigger notification on client proposal accept
+[2026-07-04T00:29:11.962785] feat: implement contact form admin notification
+[2026-07-04T00:30:15.962785] feat: implement message updates notification trigger
+[2026-07-04T01:34:56.962785] feat: build client useNotifications react hook
+[2026-07-04T01:47:52.962785] feat: add animated notification bell UI component
+[2026-07-04T01:58:31.962785] feat: mount notification bell in client layouts
+[2026-07-04T19:16:31.962785] feat: mount notification bell in admin layout sidebar
+[2026-07-04T20:28:13.962785] chore: run alembic database migrations
+[2026-07-04T21:03:26.962785] feat: add secure initial admin credentials env configuration
+[2026-07-04T21:25:49.962785] feat: add transactional invite email service using Resend
+[2026-07-04T22:00:21.962785] feat: configure styled glassmorphic HTML email template
+[2026-07-04T23:11:09.962785] feat: implement google oauth redirect url generation
+[2026-07-04T23:51:01.962785] feat: handle google sso profile token verification callback
+[2026-07-05T00:38:18.962785] feat: implement domain-based auto-admin provisioning
+[2026-07-05T18:01:23.962785] feat: add sign-in with google button to login pages
+[2026-07-05T18:55:37.962785] feat: parse URL tokens in layouts and persist access
+[2026-07-05T19:40:38.962785] cleanup: remove developer report and task logs
+[2026-07-05T21:49:17.962785] cleanup: merge next.js config files and ignore builds
+[2026-07-05T22:19:37.962785] chore: update graphify codebase graph index
